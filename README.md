@@ -917,7 +917,7 @@ export OLLAMA_QWEN_MODEL=qwen2.5:32b   # 或任何 ollama 支持的模型
 
 如果您的复现遇到了困难，请随时联系！
 
-📧 **zeromakers@outlook.com**
+📧 **18860967371@163.com**
 
 <br>
 
